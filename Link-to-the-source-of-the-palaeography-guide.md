@@ -1,0 +1,1 @@
+[https://github.com/homermultitext/VA-paleography/blob/master/paleography-src/md/PaleographicGuide.md](https://github.com/homermultitext/VA-paleography/blob/master/paleography-src/md/PaleographicGuide.md)
