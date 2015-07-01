@@ -22,11 +22,13 @@ image main scholion
 * to summarize: the word "τό" (generally an article) is used here as a demonstrative pronoun. Everybody agrees on that. However (μήν) we should not infer from this that we need to pause after each and every word, as some seem to have thought.
 * note: μήν implies a relation between the first sentence (about "τό" being a pronoun and the second sentence that adresses issues of performance or punctuation.
 * first question that emerges: what were the τινες mentioned in the last sentence thinking? Why would you pause after each word?
+
 ---
 ##What were τινες thinking?!
 * Erbse says: we have no idea what they were thinking.
 * Might it be an issue of accentuation? Some standardworks on accentuation (Laum) seems to think that there might be evidence for peculiar accentuation issues for articles-used-as-pronouns. There is no evidence for this in the early grammarians that make up the bulk of our scholiastic material.
 * Might it be an issue of performance?
+
 ---
 ##A close parallel
 * Iliad book 1 line 396: πολλάκι γάρ σεο πατρὸς ἐνὶ μεγάροισιν ἄκουσα
@@ -35,6 +37,7 @@ image main scholion
 * translation: "One need to pause (same word διασταλτέον!) briefly after the pronoun (same word ἀντωνυμίαν!); for the construction runs as follows (here follows a prose rendition of the same line, but omitting the adverbial frase πατρὸς ἐνὶ μεγάροισιν): "for often have I heard you"
 * the point: σεο and πατρὸς are NOT to be taken together, even though they agree in case, number and gender. σεο is a complement of the verb ἀκούω (ἀκούω takes the genetive: "I have heard you"), but πατρὸς is an attribute that goes with ἐνὶ μεγάροισιν ("my father's palace").
 * βραχὺ δὲ διασταλτεόν is a *PERFORMANCE DIRECTION* that gives the reader (remember that people read out loud!) directions how to *parse* the sentence
+
 ---
 ##Back to our scholion
 * scholion on 19.63: similarly you need to parse the line Τρωσί τὸ 
