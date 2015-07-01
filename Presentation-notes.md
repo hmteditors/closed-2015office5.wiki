@@ -50,8 +50,12 @@ repeat image scholion 19.63
 
 * scholion on 19.63: similarly you need to parse the line τό κέρδιον *NOT* as one wordgroup but as subject and predicate. This is the first sentence of the scholion.
 * The performer is offered help in the *main text*: the dots before and after τό help to single τό out as the subject of the sentence and as a pronoun. 
-* *However*, and this is the second sentence of the scholion, one should not mistake the dots for *punctuation marks*; they are merely there to help you in the performance of the line.
+* *However*, and this is the second sentence of the scholion, one should not mistake the dots in the main text for *punctuation marks*; they are merely there to help you in the performance of the line.
 * Therefore, the τινες may not necessarily be grammarians (as Erbse assumes "illi grammatici"), but may be casual readers
 
 ---
+##Implications and further directions
 
+* further insight into the use of periods and punctuation in Homer
+* potential insight into how the Iliad evolved as a grammatical text
+* a call to investigate other similar contexts in which periods are used, and come closer to solving the question of punctuation, pronunciation, and performance in Homer
