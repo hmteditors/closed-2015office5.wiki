@@ -7,6 +7,7 @@
 image main text line 63
 * lavish punctuation after each word.
 * has the punctuator gone mad here.
+
 ---
 ##Some context: Achilles confronts Agamemnon
 image maintext lines 59-64
