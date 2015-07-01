@@ -1,9 +1,9 @@
--Point out interesting punctuation in main text
--Acknowledge that there are no critical signs associated with the line or the scholion
--Read/translate scholion
--The scholiast seems to be making two points: one about how το is a pronoun, the other about how the reader should not interpret the three words as having been separately punctuated, as some (grammarians?) have thought.
--Read Erbse's Latin commentary on the scholion. It's interesting to speculate about what these "others" were thinking (about whether or not the periods were meant to be taken as punctuation), but nothing can be said with certainty. 
--Point out Laum's commentary on the Alexandrian Accentuation System. Apparently later grammarians (supposedly at or before the time of our Byzantine scholiast) would have treated the pronoun το differently from the article to differentiate between the two. The pronoun would be pronounced with an intermediate accent of sorts, between the pitch of a grave and an acute. 
--Therefore, it is possible that the periods, separating the το from the τρωσι and the κερδιον, may be reminding the reader not only that το is a pronoun and not an article, but also that it has an elevation of pitch not expressible with the grave alone.
--TLG search of διασταλτεον and αντωνυμια: often the word αντωνυμια accompanies the word αντιδιασταλτικη, which is used to denote a contrastive construction.
--We do not believe the scholion eliminates the above possibility that the pronoun το is used contrastively. Yet, it certainly eliminates the possibility that the periods are meant to be interpreted as punctuation.
+- Point out interesting punctuation in main text
+- Acknowledge that there are no critical signs associated with the line or the scholion
+- Read/translate scholion
+- The scholiast seems to be making two points: one about how το is a pronoun, the other about how the reader should not interpret the three words as having been separately punctuated, as some (grammarians?) have thought.
+- Read Erbse's Latin commentary on the scholion. It's interesting to speculate about what these "others" were thinking (about whether or not the periods were meant to be taken as punctuation), but nothing can be said with certainty. 
+- Point out Laum's commentary on the Alexandrian Accentuation System. Apparently later grammarians (supposedly at or before the time of our Byzantine scholiast) would have treated the pronoun το differently from the article to differentiate between the two. The pronoun would be pronounced with an intermediate accent of sorts, between the pitch of a grave and an acute. 
+- Therefore, it is possible that the periods, separating the το from the τρωσι and the κερδιον, may be reminding the reader not only that το is a pronoun and not an article, but also that it has an elevation of pitch not expressible with the grave alone.
+- TLG search of διασταλτεον and αντωνυμια: often the word αντωνυμια accompanies the word αντιδιασταλτικη, which is used to denote a contrastive construction.
+- We do not believe the scholion eliminates the above possibility that the pronoun το is used contrastively. Yet, it certainly eliminates the possibility that the periods are meant to be interpreted as punctuation.
