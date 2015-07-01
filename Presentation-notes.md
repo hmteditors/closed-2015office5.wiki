@@ -35,7 +35,7 @@ image main scholion
 * Iliad book 1 line 396: πολλάκι γάρ σεο πατρὸς ἐνὶ μεγάροισιν ἄκουσα
 * translation: "For often I have heard you in my father's palace"
 * scholion on this line: βραχὺ δὲ διασταλτέον μετὰ τὴν ἀντωνυμίαν· τὸ γὰρ ἑξῆς ἐστι, πολλάκι γάρ σου ἤκουσα.
-* translation: "One need to pause (same word διασταλτέον!) briefly after the pronoun (same word ἀντωνυμίαν!); for the construction runs as follows (here follows a prose rendition of the same line, but omitting the adverbial frase πατρὸς ἐνὶ μεγάροισιν): "for often have I heard you"
+* translation: "One need to pause (same word διασταλτέον!) briefly after the pronoun (same word ἀντωνυμίαν!); for the construction (τὸ γὰρ ἑξῆς) runs as follows (here follows a prose rendition of the same line, but omitting the adverbial frase πατρὸς ἐνὶ μεγάροισιν): "for often have I heard you"
 * the point: σεο and πατρὸς are NOT to be taken together, even though they agree in case, number and gender. σεο is a complement of the verb ἀκούω (ἀκούω takes the genetive: "I have heard you"), but πατρὸς is an attribute that goes with ἐνὶ μεγάροισιν ("my father's palace").
 * βραχὺ δὲ διασταλτεόν is a *PERFORMANCE DIRECTION* that gives the reader (remember that people read out loud!) directions how to *parse* the sentence
 
