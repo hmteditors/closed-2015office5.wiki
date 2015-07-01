@@ -28,9 +28,9 @@ image main scholion
 ##What is going on here?
 repeat image scholion
 1. What is the relation between the two sentences?
-* Might it be an issue of accentuation? Some standardworks on accentuation (Laum) seems to think that there might be evidence for peculiar accentuation issues for articles-used-as-pronouns. There is no evidence for this in the early grammarians that make up the bulk of our scholiastic material.
+Might it be an issue of accentuation? Some standardworks on accentuation (Laum) seems to think that there might be evidence for peculiar accentuation issues for articles-used-as-pronouns. There is no evidence for this in the early grammarians that make up the bulk of our scholiastic material.
 2. What were τινες thinking?
-* Erbse says: we have no idea what they were thinking.
+Erbse says: we have no idea what they were thinking.
 
 ---
 ##A close parallel
