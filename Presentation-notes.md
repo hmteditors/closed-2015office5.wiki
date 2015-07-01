@@ -21,15 +21,17 @@ image main scholion
 * translation: "to Hector and the Trojans this", the particle "τό" is a pronoun (ἀντωνυμία) by consensus. However, one should not pause after each as some have thought.
 * to summarize: the word "τό" (generally an article) is used here as a demonstrative pronoun. Everybody agrees on that. However (μήν) we should not infer from this that we need to pause after each and every word, as some seem to have thought.
 * note: μήν implies a relation between the first clause (about "τό" being a pronoun) and the second clause that adresses issues of performance or punctuation.
-* first question that emerges: what is the precise relation between these 2 clauses? What do pronouns have to do with punctuation or performance of pauses?
-* second question that emerges: what were the τινες mentioned in the last sentence thinking? Why would you pause after each word?
 
 ---
-##What is going on here?
+##Research Questions
+
 repeat image scholion
-1. What is the relation between the two sentences?
+
+2 questions that emerge from this scholion:
+
+1. What is the relation between the two sentences? (i.e. between article-as-pronoun and the διασταλτέον issue)
 Might it be an issue of accentuation? Some standardworks on accentuation (Laum) seems to think that there might be evidence for peculiar accentuation issues for articles-used-as-pronouns. There is no evidence for this in the early grammarians that make up the bulk of our scholiastic material.
-2. What were τινες thinking?
+2. What were τινες thinking? Why *would* you punctuate after each and every word?
 Erbse says: we have no idea what they were thinking.
 
 ---
