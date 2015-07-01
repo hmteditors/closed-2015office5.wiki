@@ -6,7 +6,7 @@
 ##Book 19, line 63: peculiar use of punctuation
 image main text line 63
 * lavish punctuation after each word.
-* has the punctuator gone mad here?
+* has the punctuator gone mad here.
 ---
 ##Some context: Achilles confronts Agamemnon
 image maintext lines 59-64
