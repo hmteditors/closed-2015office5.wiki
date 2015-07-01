@@ -1,1 +1,2 @@
 ἕκτορι μὲν καὶ Τρωσὶ τὸ, ἀντωνυμία μὲν ὁμολογουμένως τὸ τό μόριον οὐ μὴν διασταλτέον καταυτὸ ὡς ἔδοξε τισίν
+"to Hector and the Trojans this", the particle "τό" is a pronoun (ἀντωνυμία) by consensus. However, one should not pause after each <word> as some have thought.
