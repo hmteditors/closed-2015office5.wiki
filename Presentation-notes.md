@@ -30,7 +30,7 @@ repeat image scholion
 2 questions that emerge from this scholion:
 
 1. What is the relation between the two sentences? (i.e. between article-as-pronoun and the διασταλτέον issue)
-Might it be an issue of accentuation? Some standardworks on accentuation (Laum) seems to think that there might be evidence for peculiar accentuation issues for articles-used-as-pronouns. There is no evidence for this in the early grammarians that make up the bulk of our scholiastic material.
+Might there be an issue of accentuation? Some standardworks on accentuation (Laum) seems to think that there might be evidence for peculiar accentuation issues for articles-used-as-pronouns. There is no evidence for this in the early grammarians that make up the bulk of our scholiastic material.
 2. What were τινες thinking? Why *would* you punctuate after each and every word?
 Erbse says: we have no idea what they were thinking.
 
