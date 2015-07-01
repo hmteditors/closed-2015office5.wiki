@@ -18,8 +18,8 @@ image maintext lines 59-64
 image main scholion
 - transcription: ἕκτορι μὲν καὶ Τρωσὶ τὸ, ἀντωνυμία μὲν ὁμολογουμένως τὸ τό μόριον οὐ μὴν διασταλτέον καταυτὸ ὡς ἔδοξε τισίν
 - translation: "to Hector and the Trojans this", the particle "τό" is a pronoun (ἀντωνυμία) by consensus. However, one should not pause after each as some have thought.
-- to summarize: the word "τό" (generally an article) is used here as a demonstrative pronoun. Everybody agrees on that. However (μὴν) we should not infer from this that we need to pause after each and every word, as some seem to have thought.
-- note: μὴν implies a relation between the first sentence (about "τό" being a pronoun and the second sentence that adresses issues of performance or punctuation.
+- to summarize: the word "τό" (generally an article) is used here as a demonstrative pronoun. Everybody agrees on that. However (μήν) we should not infer from this that we need to pause after each and every word, as some seem to have thought.
+- note: μήν implies a relation between the first sentence (about "τό" being a pronoun and the second sentence that adresses issues of performance or punctuation.
 - first question that emerges: what were the τινες mentioned in the last sentence thinking? Why would you pause after each word?
 ---
 ##What were τινες thinking?!
