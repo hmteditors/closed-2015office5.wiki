@@ -56,6 +56,6 @@ repeat image scholion 19.63
 ---
 ##Implications and further directions
 
-* further insight into the use of periods and punctuation in Homer
-* potential insight into how the Iliad evolved as a grammatical text
-* a call to investigate other similar contexts in which periods are used, and come closer to solving the question of punctuation, pronunciation, and performance in Homer
+* further insight into the use of periods in the Venetus A-text
+* potential insight into how the Iliad-text was used in Alexandrian times: no silent reading, but "performance"
+* further directions: a systematic inquiry into how periods are used, how grammatical terms such as διαστέλλω are used.
