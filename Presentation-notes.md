@@ -5,7 +5,7 @@
 *Tazuko van Berkel, Michael Kelley, Thom van Leuveren*
 
 ---
-##Book 19, line 63: peculiar use of punctuation
+##Book 19, line 63: has the punctuator gone mad?
 ![main text][Iliad19line63]
 
 *MICHAEL*
