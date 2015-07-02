@@ -10,7 +10,7 @@
 
 *MICHAEL*
 * lavish punctuation after each word.
-* has the punctuator gone mad here.
+* has the punctuator gone mad here?
 
 *THOM*
 Some context: Achilles confronts Agamemnon
