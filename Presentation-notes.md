@@ -55,7 +55,7 @@ Erbse says: we have no idea what they were thinking.
 * βραχὺ δὲ διασταλτεόν is a *PERFORMANCE DIRECTION* that gives the reader (remember that people read out loud!) directions how to *parse* the sentence
 
 ---
-##Back to our scholion
+##Back to our scholion: some conclusions
 
 ![scholion5][MainScholion5]
 
