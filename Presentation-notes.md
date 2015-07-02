@@ -8,11 +8,11 @@
 ##Book 19, line 63: has the punctuator gone mad?
 ![main text][Iliad19line63]
 
-*MICHAEL*
+**MICHAEL**
 * lavish punctuation after each word.
 * has the punctuator gone mad here?
 
-*THOM*
+**THOM**
 Some context: Achilles confronts Agamemnon
 * paraphrase until 59: Achilles is about to let go of his wrath, but first adresses Agamemnon and raises the question whether their conflict over one girl was worth all the losses.
 * exact translation of line 63: "For Hector and the Trojans this was better"
@@ -20,7 +20,7 @@ Some context: Achilles confronts Agamemnon
 ---
 ##The fifth main scholion
 ![scholion5][MainScholion5]
-*MICHAEL*
+**MICHAEL**
 * transcription: ἕκτορι μὲν καὶ Τρωσὶ τὸ, ἀντωνυμία μὲν ὁμολογουμένως τὸ τό μόριον οὐ μὴν διασταλτέον καταυτὸ ὡς ἔδοξε τισίν
 * translation: "to Hector and the Trojans this", the particle "τό" is a pronoun (ἀντωνυμία) by consensus. However, one should not pause after each as some have thought.
 * to summarize: the word "τό" (generally an article) is used here as a demonstrative pronoun. Everybody agrees on that. However (μήν) we should not infer from this that we need to pause after each and every word, as some seem to have thought.
@@ -31,7 +31,7 @@ Some context: Achilles confronts Agamemnon
 
 ![scholion5][MainScholion5]
 
-*MICHAEL*
+**MICHAEL**
 2 questions that emerge from this scholion:
 
 1. What is the relation between the two sentences? (i.e. between article-as-pronoun and the διασταλτέον issue)
@@ -45,7 +45,7 @@ Erbse says: we have no idea what they were thinking.
 ![close parallela][Scholion1line396a]
 ![close parallelb][Scholion1line396b]
 
-*THOM*
+**THOM**
 
 * Iliad book 1 line 396: πολλάκι γάρ σεο πατρὸς ἐνὶ μεγάροισιν ἄκουσα
 * translation: "For often I have heard you in my father's palace"
@@ -59,7 +59,7 @@ Erbse says: we have no idea what they were thinking.
 
 ![scholion5][MainScholion5]
 
-*THOM*
+**THOM**
 
 * scholion on 19.63: similarly you need to parse the line τό κέρδιον *NOT* as one wordgroup but as subject and predicate. This is the **first** sentence of the scholion.
 * The performer is offered help in the *main text*: the periods before and after τό help to single τό out as the subject of the sentence and as a pronoun. 
@@ -69,7 +69,7 @@ Erbse says: we have no idea what they were thinking.
 ---
 ##Implications and further directions
 
-*MICHAEL*
+**MICHAEL**
 
 * further insight into the use of periods in the Venetus A-text
 * potential insight into how the Iliad-text was used in Alexandrian times: no silent reading, but "performance"
