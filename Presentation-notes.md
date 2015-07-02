@@ -76,7 +76,7 @@ Erbse says: we have no idea what they were thinking.
 * further directions: a systematic inquiry into how periods are used, how grammatical terms such as διαστέλλω are used.
 
 ---
-links
+
 [Iliad19line63]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252VN-0754.tif&RGN=0.482,0.4545,0.311,0.027&WID=9000&CVT=JPEG
 
 [MainScholion5]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252VN-0754.tif&RGN=0.233,0.5402,0.209,0.0601&WID=9000&CVT=JPEG
